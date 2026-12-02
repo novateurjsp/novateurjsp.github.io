@@ -1,0 +1,33 @@
+{% assign stats = site.data.scholar %}
+{% assign citation_years = stats.cites_per_year %}
+{% assign year_offset = citation_years.size | minus: 6 | at_least: 0 %}
+{% assign max_citations = 1 %}
+{% for entry in citation_years offset:year_offset %}
+  {% if entry[1] > max_citations %}{% assign max_citations = entry[1] %}{% endif %}
+{% endfor %}
+<section class="research-impact" aria-labelledby="research-impact-title">
+  <div class="research-impact__heading">
+    <h2 id="research-impact-title">Research impact</h2>
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+  </div>
+  <div class="research-impact__body">
+    <dl class="research-impact__metrics">
+      <div><dt>Citations</dt><dd data-scholar-metric="citedby">{{ stats.citedby }}</dd></div>
+      <div><dt>h-index</dt><dd data-scholar-metric="hindex">{{ stats.hindex | default: '&mdash;' }}</dd></div>
+      <div><dt>i10-index</dt><dd data-scholar-metric="i10index">{{ stats.i10index | default: '&mdash;' }}</dd></div>
+    </dl>
+    <div class="citation-history"{% if citation_years.size == 0 %} hidden{% endif %}>
+      <h3>Citations by year</h3>
+      <ol class="citation-history__bars" data-scholar-chart aria-label="Citations by year">
+        {% for entry in citation_years offset:year_offset %}
+        <li class="citation-history__year">
+          <span class="citation-history__value">{{ entry[1] }}</span>
+          <span class="citation-history__track" aria-hidden="true"><span class="citation-history__bar" style="height: {{ entry[1] | times: 100.0 | divided_by: max_citations }}%"></span></span>
+          <span class="citation-history__label">{{ entry[0] }}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+  <p class="research-impact__source">Google Scholar <span aria-hidden="true">&middot;</span> As of <time data-scholar-date datetime="{{ stats.updated | escape }}">{{ stats.updated | date: '%b %d, %Y' }}</time></p>
+</section>

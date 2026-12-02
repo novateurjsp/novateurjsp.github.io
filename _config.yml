@@ -10,6 +10,9 @@ title                    : "Shengpeng Ji"
 description              : "Senior Research Scientist in HunYuan LLM Team. Focusing on speech, LLM."
 repository               : "novateurjsp/novateurjsp.github.io"
 google_scholar_stats_use_cdn : true
+google_scholar_id         : "zuRaB-oAAAAJ"
+# "none" hides the footer statistics; "impact" optionally shows citation history.
+homepage_footer          : "none"
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/

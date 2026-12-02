@@ -36,7 +36,8 @@ Some examples:
 1. Configure the google scholar citation crawler:
     1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
     1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
+    1. Enable **Actions -> Get Citation Data** and use **Run workflow** for the first refresh. The job publishes `gs_data.json` to `google-scholar-stats` after validation. It runs on every push to `main`, including page content edits, and daily at 08:23 UTC.
+    1. Direct Scholar requests can be rate limited. Optionally configure the `SERPAPI_KEY` Actions secret to use the Google Scholar author API. Keys stay in Actions, never in the page. See [statistics maintenance](docs/statistics.md) for recovery and fallback behavior.
 1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
 1. Modify the configuration of your homepage `_config.yml`:
     1. `title`: the title of your homepage

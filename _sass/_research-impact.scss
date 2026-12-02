@@ -1,0 +1,92 @@
+.page__content .scholar-citation {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.08em 0.45em;
+  border-radius: 4px;
+  background: #edf7f5;
+  color: #11685f;
+  font-size: 0.9em;
+  white-space: nowrap;
+
+  &:hover { background: #dff0ec; }
+}
+
+.scholar-inline-date { color: #636a70; font-size: 0.75em; }
+
+.research-impact {
+  margin: 3rem 0 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #dde2e4;
+  letter-spacing: 0;
+
+  [hidden] { display: none !important; }
+}
+
+.research-impact__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+
+  h2 { margin: 0; font-size: 1.15rem; }
+  a { font-size: 0.75rem; }
+  i { margin-left: 0.25em; }
+}
+
+.research-impact__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+}
+
+.page__content .research-impact__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+
+  div { display: flex; flex-direction: column; gap: 0.3rem; }
+  dt { order: 2; margin: 0; color: #636a70; font-size: 0.7rem; font-weight: 400; }
+  dd { margin: 0; color: #24302e; font-size: 1.5rem; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  div:first-child dd { color: #11685f; }
+}
+
+.citation-history {
+  min-width: 0;
+  h3 { margin: 0 0 0.8rem; color: #636a70; font-size: 0.7rem; font-weight: 400; }
+}
+
+.page__content .citation-history__bars {
+  display: flex;
+  gap: 0.8rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.page__content .citation-history__year {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  grid-template-rows: 1rem 4.5rem 1rem;
+  gap: 0.3rem;
+  margin: 0;
+  text-align: center;
+  font-size: 0.65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.citation-history__track { display: flex; align-items: flex-end; border-bottom: 1px solid #dce5e2; }
+.citation-history__bar { display: block; width: 100%; min-height: 2px; max-width: 2.5rem; margin: 0 auto; background: #81bbb0; border-radius: 3px 3px 0 0; }
+.citation-history__year:last-child .citation-history__bar { background: #dc856c; }
+.citation-history__label { color: #636a70; }
+.page__content .research-impact__source { margin: 1.2rem 0 0; color: #636a70; font-size: 0.65rem; }
+
+@media (max-width: 640px) {
+  .research-impact__body { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .research-impact__heading { margin-bottom: 1.25rem; }
+}

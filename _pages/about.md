@@ -8,17 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
 I am a Senior Research Scientist in Tencent HunYuan LLM Team now. I am a core contributor to **Hy-Realtime-3.0**, with primary contributions to its reinforcement learning and agentic search capabilities, and was responsible for training the final model. 
-I also worked(intern) at [MSRA-Natural Language Computing Group](https://www.microsoft.com/en-us/research/group/natural-language-computing/) <img src='./images/microsoft_logo.svg' style="width: 4em;">, Alibaba Speech Lab, Qwen LLM Team ago. I have published some papers (第一作者) at the top international AI conferences such as ICLR2025, ACL2025, ACL2024, AAAI2025, ICASSP2024 with total google scholar citations <a href='https://scholar.google.com/citations?user=zuRaB-oAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. I was selected as 华为天才少年, 阿里星 and **Chu Kochen Presidential Scholarship** in Zhejiang University in 2025.
+I also worked(intern) at [MSRA-Natural Language Computing Group](https://www.microsoft.com/en-us/research/group/natural-language-computing/) <img src='./images/microsoft_logo.svg' style="width: 4em;">, Alibaba Speech Lab, Qwen LLM Team ago. I have published some papers (第一作者) at the top international AI conferences such as ICLR2025, ACL2025, ACL2024, AAAI2025, ICASSP2024 with {% include scholar_citation.html %} on Google Scholar. I was selected as 华为天才少年, 阿里星 and **Chu Kochen Presidential Scholarship** in Zhejiang University in 2025.
 
 
 
@@ -207,10 +200,11 @@ Authors: **Shengpeng Ji**, Minghui Fang, Ziyue Jiang, Rongjie Huang, Jialong Zuo
 
 ``Arxiv`` [WavReward: Spoken Dialogue Models With Generalist Reward Evaluators](), Shengpeng Ji, Tianle Liang, Yangzhuo Li, Jialong Zuo, Minghui Fang, Jinzheng He, Yifu Chen, Zhengqing Liu, Ziyue Jiang, Xize Cheng, Siqi Zheng, Jin Xu, Junyang Lin, Zhou Zhao
 
-``Arxiv`` [WavBench: Benchmarking Reasoning, Colloquialism, and Paralinguistics for End-to-End Spoken Dialogue Models](), **Yangzhuo Li<sup>*</sup>**, **Shengpeng Ji<sup>*✉</sup>**, **Yifu Chen<sup>*</sup>**, **Tianle Liang<sup>*</sup>**, Haorong Ying, Yule Wang, Junbo Li, Jun Fang, Zhou Zhao
-
 
 ``Arxiv, Survey`` [WavChat: A Survey of Spoken Dialogue Models](), Shengpeng Ji, Yifu Chen, Minghui Fang, Jialong Zuo, Jingyu Lu, Hanting Wang, Ziyue Jiang, Long Zhou, Shujie Liu, Xize Cheng, Xiaoda Yang, Zehan Wang, Qian Yang, Jian Li, Yidi Jiang, Jingzhen He, Yunfei Chu, Jin Xu, Zhou Zhao
+
+
+``AAAI 2027`` [WavBench: Benchmarking Reasoning, Colloquialism, and Paralinguistics for End-to-End Spoken Dialogue Models](), **Yangzhuo Li<sup>*</sup>**, **Shengpeng Ji<sup>*✉</sup>**, **Yifu Chen<sup>*</sup>**, **Tianle Liang<sup>*</sup>**, Haorong Ying, Yule Wang, Junbo Li, Jun Fang, Zhou Zhao
 
 
 ``ACL 2026 Oral`` [Dual-Axis Generative Reward Model Toward Semantic and Turn-taking Robustness in Interactive Spoken Dialogue Models](), **Yifu Chen<sup>*</sup>**, **Shengpeng Ji<sup>*</sup>**, Zhengqing Liu, Qian Chen, Wen Wang, Ziqing Wang, Yangzhuo Li, Tianle Liang, Zhou Zhao
@@ -313,13 +307,6 @@ Conference Reviewer/Program Committee: EMNLP 2023, ACM-MM 2024, ECCV 2024, NeurI
 - *2024.04 - 2024.10*, [Alibaba, DAMO Academy, Tongyi Lab](https://tongyi.aliyun.com/) <img src='./images/ali.png' style="width: 5em;">, Hangzhou YunGu Area.
 - *2023.03 - 2023.08*, [MSRA,Natural Language Computing Group](https://www.microsoft.com/en-us/research/group/natural-language-computing/) <img src='./images/microsoft_logo.svg' style="width: 4em;">, Beijing HaiDian Area.
 - *2021.11 - 2022.05*, [Tsinghua Shenzhen International Graduate School](https://www.sigs.tsinghua.edu.cn/xxxb/list.htm) <img src='./images/qinghua.png' style='width: 6em;'>, Remote.
-<!--
-<script type="text/javascript" src="//rf.revolvermaps.com/0/0/6.js?i=54e0ojatafc&amp;m=7&amp;c=e63100&amp;cr1=ffffff&amp;f=arial&amp;l=0&amp;bv=90&amp;lx=-420&amp;ly=420&amp;hi=20&amp;he=7&amp;hc=a8ddff&amp;rs=80" async="async"></script> -->
-<br />
-<br />
-<br />
-<br />
-<br />
-<div style="text-align: center; line-height: 100px">
-<a href='https://clustrmaps.com/site/1c2mn'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=080808&w=590&t=tt&d=9ho8v9ULH9xn-2TksQGHsXGbF0_TWVbqlTuc_kmS7Ls&co=ffffff&ct=808080'/></a>
-</div>
+{% if site.homepage_footer == "impact" %}
+{% include research_impact.html %}
+{% endif %}
