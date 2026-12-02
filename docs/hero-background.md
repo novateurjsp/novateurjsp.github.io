@@ -5,7 +5,7 @@ The homepage has a full-screen introduction followed by the original academic co
 - `images/hero/sky-light.jpg`: https://www.dandyweng.com/images/atf-whiteout.jpg
 - `images/hero/sky.jpg`: https://www.dandyweng.com/images/atf.jpg
 
-The photographs remain credited to Dandy Weng in the opening section. They are copied unchanged, with no AI generation or image alteration. Source attribution does not imply a separate license grant.
+The photographs are by Dandy Weng; their source is recorded here. They are copied unchanged, with no AI generation or image alteration. Source attribution does not imply a separate license grant.
 
 The opening section is enabled by `home_hero: true` in `_pages/about.md`. Its layout is in `_includes/home_hero.html`, navigation in `_includes/hero_navigation.html`, styles in `_sass/_home-hero.scss`, and scroll behavior in `assets/js/home-hero.js`. Profile links and avatar use the existing `_config.yml` values.
 
