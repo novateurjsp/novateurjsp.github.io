@@ -23,7 +23,7 @@
 2. Open GitHub **Actions -> Get Citation Data**. If disabled, choose **Enable workflow**, then **Run workflow**. A disabled workflow must be re-enabled in GitHub; editing local files cannot change that setting.
 3. The crawler uses `GOOGLE_SCHOLAR_ID` from Actions Secrets when present, otherwise the author ID in `_data/scholar.json`. Keep it consistent with `google_scholar_id` and `author.googlescholar` in `_config.yml`.
 4. For environments where Google blocks direct requests, configure **Settings -> Secrets and variables -> Actions -> New repository secret**, name `SERPAPI_KEY`, value your API key. The crawler uses the Google Scholar author engine, including pagination. Check the provider's account quota; no paid subscription or API account is created by this change.
-5. Confirm the run succeeds and the `updated` timestamp changes in `google-scholar-stats/gs_data.json`. Refresh the page and check its displayed date. The browser checks both raw GitHub and jsDelivr and retains the newest valid snapshot.
+5. Confirm the run succeeds and the `updated` timestamp changes in `google-scholar-stats/gs_data.json`. Refresh the page and check the citation badge's hover tooltip for the data date. The browser checks both raw GitHub and jsDelivr and retains the newest valid snapshot.
 
 The job runs on every push to `main`, including page content changes, and daily at 08:23 UTC (16:23 China time). It also supports manual runs. Local edits alone do not trigger GitHub Actions; the commit must be pushed, and the workflow must be enabled. Requests are bounded by a five-minute step timeout. A fetch or validation failure makes the job fail visibly and skips publication, preserving the previous data. Successful publishing appends a commit without force-pushing the statistics branch. Commits to `google-scholar-stats` do not trigger another refresh.
 
@@ -31,7 +31,7 @@ GitHub can disable scheduled workflows in inactive public repositories. Check Ac
 
 ## Display and Offline Snapshot
 
-The inline citation badge is HTML/CSS, with no Shields.io dependency. It shows the data date and remains readable with JavaScript disabled. With JavaScript enabled, the browser also checks its saved snapshot and two remote hosts on each page load, every five minutes while visible, and on tab visibility or focus changes. Overlapping refreshes are skipped and requests bypass the browser cache. This reads the latest successful scheduled fetch; it does not query Google Scholar directly from the browser. Invalid counts, wrong author IDs, older snapshots and malformed responses cannot replace a newer valid result.
+The inline citation badge is HTML/CSS, with no Shields.io dependency. It displays only the citation count, with the data date available in the hover tooltip, and remains readable with JavaScript disabled. With JavaScript enabled, the browser also checks its saved snapshot and two remote hosts on each page load, every five minutes while visible, and on tab visibility or focus changes. Overlapping refreshes are skipped and requests bypass the browser cache. This reads the latest successful scheduled fetch; it does not query Google Scholar directly from the browser. Invalid counts, wrong author IDs, older snapshots and malformed responses cannot replace a newer valid result.
 
 The downloadable single-file preview has remote refresh disabled so it works offline. Its citation count is an embedded snapshot, not a live value.
 

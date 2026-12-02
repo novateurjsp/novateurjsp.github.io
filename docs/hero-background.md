@@ -1,6 +1,6 @@
 # Homepage opening section
 
-The homepage has a full-screen introduction followed by the original academic content and sidebar. Its two sky photographs are the exact assets requested from Dandy Weng's homepage, downloaded on December 2, 2026:
+The homepage has a full-screen introduction followed by the original academic content spanning the content area's full width. The separate profile sidebar is disabled with `author_profile: false`; the opening section retains the profile and contact links. Its two sky photographs are the exact assets requested from Dandy Weng's homepage, downloaded on December 2, 2026:
 
 - `images/hero/sky-light.jpg`: https://www.dandyweng.com/images/atf-whiteout.jpg
 - `images/hero/sky.jpg`: https://www.dandyweng.com/images/atf.jpg
