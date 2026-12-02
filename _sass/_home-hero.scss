@@ -234,6 +234,31 @@
   }
 }
 
+@media (max-width: $medium - 1px) {
+  .has-home-hero .paper-box {
+    flex-direction: column;
+    align-items: stretch;
+
+    .paper-box-text {
+      flex: none;
+      width: 100%;
+      max-width: none;
+      padding-left: 0;
+    }
+
+    .paper-box-image {
+      width: 100%;
+      min-width: 0;
+      max-width: none;
+
+      > div {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+  }
+}
+
 @media (max-width: 500px) {
   .home-hero {
     &__stage { min-height: 560px; }

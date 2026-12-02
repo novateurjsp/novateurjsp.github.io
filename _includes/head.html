@@ -19,7 +19,7 @@
 {% if page.home_hero %}
 <link rel="preload" as="image" href="{{ '/images/hero/sky-light.jpg' | relative_url }}" fetchpriority="high">
 {% endif %}
-<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <meta http-equiv="cleartype" content="on">
 <head>
