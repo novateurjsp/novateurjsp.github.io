@@ -2,6 +2,9 @@
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}
+{% if page.home_hero %}
+<script defer src="{{ '/assets/js/home-hero.js' | relative_url }}"></script>
+{% endif %}
 
 <script>
 (function () {

@@ -3,6 +3,7 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
+home_hero: true
 redirect_from: 
   - /about/
   - /about.html
@@ -70,6 +71,8 @@ I have long aspired to and dedicated myself to producing impactful work, whether
 - *2024.06*: We propose [ControlSpeech](https://github.com/jishengpeng/controlspeech) [![](https://img.shields.io/github/stars/jishengpeng/ControlSpeech?style=social&label=Code+Stars)](https://github.com/jishengpeng/controlspeech) on arxiv.
 - *2024.02*: We propose SOTA codec model [Language-Codec](https://arxiv.org/abs/2402.12208) [![](https://img.shields.io/github/stars/jishengpeng/languagecodec?style=social&label=Code+Stars)](https://github.com/jishengpeng/languagecodec) on arxiv.
 -->
+
+<span id="publications"></span>
 
 # 📝 Publications(First author/Co-first author/Corresponding author/High-impact)
 

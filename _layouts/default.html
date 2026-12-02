@@ -9,10 +9,15 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body{% if page.home_hero %} class="has-home-hero"{% endif %}>
 
     {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    {% if page.home_hero %}
+      {% include hero_navigation.html %}
+      {% include home_hero.html %}
+    {% else %}
+      {% include masthead.html %}
+    {% endif %}
 
     <div id="main" role="main">
       {% include sidebar.html %}

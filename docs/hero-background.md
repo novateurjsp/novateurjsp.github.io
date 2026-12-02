@@ -1,0 +1,12 @@
+# Homepage opening section
+
+The homepage has a full-screen introduction followed by the original academic content and sidebar. Its two sky photographs are the exact assets requested from Dandy Weng's homepage, downloaded on December 2, 2026:
+
+- `images/hero/sky-light.jpg`: https://www.dandyweng.com/images/atf-whiteout.jpg
+- `images/hero/sky.jpg`: https://www.dandyweng.com/images/atf.jpg
+
+The photographs remain credited to Dandy Weng in the opening section. They are copied unchanged, with no AI generation or image alteration. Source attribution does not imply a separate license grant.
+
+The opening section is enabled by `home_hero: true` in `_pages/about.md`. Its layout is in `_includes/home_hero.html`, navigation in `_includes/hero_navigation.html`, styles in `_sass/_home-hero.scss`, and scroll behavior in `assets/js/home-hero.js`. Profile links and avatar use the existing `_config.yml` values.
+
+The background transitions from the bright sky to the sunset while the visitor scrolls through a short, 35%-of-viewport introduction. No video, canvas, timer, external animation library, or background tracking requests are needed. With JavaScript disabled or reduced motion enabled, the section remains a static, readable introduction and the navigation links still work.

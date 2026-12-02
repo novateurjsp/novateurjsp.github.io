@@ -16,6 +16,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- For all browsers -->
+{% if page.home_hero %}
+<link rel="preload" as="image" href="{{ '/images/hero/sky-light.jpg' | relative_url }}" fetchpriority="high">
+{% endif %}
 <link rel="stylesheet" href="assets/css/main.css">
 
 <meta http-equiv="cleartype" content="on">

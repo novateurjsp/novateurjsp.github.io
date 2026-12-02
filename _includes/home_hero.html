@@ -1,0 +1,27 @@
+<section class="home-hero" id="home" aria-labelledby="hero-name" data-home-hero>
+  <div class="home-hero__stage">
+    <div class="home-hero__sky" aria-hidden="true">
+      <div class="home-hero__image home-hero__image--light"></div>
+      <div class="home-hero__image home-hero__image--sunset"></div>
+    </div>
+    <div class="home-hero__profile">
+      <img class="home-hero__avatar" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="112" height="112" fetchpriority="high">
+      <p class="home-hero__eyebrow">Speech &nbsp; / &nbsp; Language &nbsp; / &nbsp; Intelligence</p>
+      <h1 id="hero-name">{{ site.author.name }}</h1>
+      <p class="home-hero__role">Senior Research Scientist</p>
+      <p class="home-hero__affiliation">Tencent HunYuan</p>
+      <div class="home-hero__links" aria-label="Profile and contact links">
+        <a href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+        <span aria-hidden="true">/</span>
+        <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+      </div>
+    </div>
+    <div class="home-hero__bottom">
+      <span class="home-hero__note">A little about me, and what I work on.</span>
+      <a class="home-hero__scroll" href="#about-me" target="_self">Explore my research <span aria-hidden="true">↓</span></a>
+      <a class="home-hero__credit" href="https://www.dandyweng.com/" target="_blank" rel="noopener noreferrer">Sky photography · Dandy Weng</a>
+    </div>
+  </div>
+</section>
