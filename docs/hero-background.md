@@ -7,7 +7,7 @@ The homepage has a full-screen introduction followed by the original academic co
 
 The photographs are by Dandy Weng; their source is recorded here. They are copied unchanged, with no AI generation or image alteration. Source attribution does not imply a separate license grant.
 
-The opening section is enabled by `home_hero: true` in `_pages/about.md`. Its layout is in `_includes/home_hero.html`, navigation in `_includes/hero_navigation.html`, styles in `_sass/_home-hero.scss`, and scroll behavior in `assets/js/home-hero.js`. Profile links and avatar use the existing `_config.yml` values.
+The opening section is enabled by `home_hero: true` in `_pages/about.md`. Its layout is in `_includes/home_hero.html`, navigation in `_includes/hero_navigation.html`, styles in `_sass/_home-hero.scss`, and scroll behavior in `assets/js/home-hero.js`. The profile links use the existing `_config.yml` values. The homepage displays the full photograph from `images/shengpeng2.jpg` beside the introduction on wide screens and above it on narrow screens.
 
 Below 768px, publication cards stack their full-width text above the image so the inherited image width cannot squeeze the text into a narrow column. The main stylesheet URL includes the site build time so mobile browsers receive updated styles after each deployment.
 
