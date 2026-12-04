@@ -5,18 +5,15 @@
       <div class="home-hero__image home-hero__image--sunset"></div>
     </div>
     <div class="home-hero__intro">
-      <div class="home-hero__profile">
-        <h1 id="hero-name">{{ site.author.name }}</h1>
-        <p class="home-hero__role">Foundation Models, Reinforcement Learning, Agentic, and Multimodal Interaction</p>
-        <div class="home-hero__links" aria-label="Profile and contact links">
-          <a href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
-          <span aria-hidden="true">/</span>
-          <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-          <span aria-hidden="true">/</span>
-          <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
-        </div>
+      <h1 id="hero-name">{{ site.author.name }}</h1>
+      <p class="home-hero__role">Foundation Models, Reinforcement Learning, Agentic, and Multimodal Interaction</p>
+      <div class="home-hero__links" aria-label="Profile and contact links">
+        <a href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+        <span aria-hidden="true">/</span>
+        <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
       </div>
-      <img class="home-hero__portrait" src="{{ '/images/shengpeng2.jpg' | relative_url }}" alt="{{ site.author.name | escape }} standing in front of a clock tower" width="1080" height="1439" fetchpriority="high">
     </div>
     <div class="home-hero__bottom">
       <a class="home-hero__scroll" href="#about-me" target="_self">Explore my research <span aria-hidden="true">↓</span></a>

@@ -138,26 +138,11 @@
   }
 
   &__intro {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: clamp(32px, 7vw, 112px);
     width: 100%;
-    max-width: 1080px;
+    max-width: 720px;
     margin: 0 auto;
+    text-align: center;
     transform: translateY(var(--profile-y));
-  }
-
-  &__profile { max-width: 490px; }
-
-  &__portrait {
-    display: block;
-    flex: none;
-    width: 34vw;
-    max-width: 420px;
-    max-width: min(420px, 45vh);
-    height: auto;
-    box-shadow: 0 12px 36px rgba(55, 61, 77, 0.12);
   }
 
   h1 {
@@ -176,6 +161,7 @@
   &__links {
     display: flex;
     align-items: center;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
     margin-top: 30px;
@@ -236,12 +222,7 @@
 }
 
 @media (max-width: 700px) {
-  .home-hero {
-    &__stage { padding: calc(var(--hero-nav-height) + 16px) 20px 20px; }
-    &__intro { flex-direction: column-reverse; gap: 22px; text-align: center; }
-    &__portrait { width: 66vw; max-width: clamp(190px, 34vh, 340px); }
-    &__links { justify-content: center; }
-  }
+  .home-hero__stage { padding: calc(var(--hero-nav-height) + 16px) 20px 20px; }
 }
 
 @media (max-width: $medium - 1px) {
