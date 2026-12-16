@@ -18,7 +18,7 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://novateurjsp.github.io/",
-  "citedby": 1926,
+  "citedby": 1971,
   "publications": {
     "zuRaB-oAAAAJ:LkGwnXOMwfcC": {
       "container_type": "Publication",
@@ -30,7 +30,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:LkGwnXOMwfcC",
-      "num_citations": 302,
+      "num_citations": 307,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8276959178777276569,16177471095289081602,12818472629001552727",
       "cites_id": [
         "8276959178777276569",
@@ -48,7 +48,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:WF5omc3nYNoC",
-      "num_citations": 238,
+      "num_citations": 246,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7518588568983734053,2787238557889171864,7628731254388044901,8511304784214107973",
       "cites_id": [
         "7518588568983734053",
@@ -67,7 +67,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:MXK_kJrjxJIC",
-      "num_citations": 159,
+      "num_citations": 165,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10592581576644801292,2803125932755251588,15074228093267111152",
       "cites_id": [
         "10592581576644801292",
@@ -85,7 +85,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:0EnyYjriUFMC",
-      "num_citations": 149,
+      "num_citations": 151,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9894513651131202376,16735322993503076322,18235593151373916504,13598293931052786139,6517017524836128956",
       "cites_id": [
         "9894513651131202376",
@@ -121,7 +121,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:_FxGoFyzp5QC",
-      "num_citations": 112,
+      "num_citations": 113,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13046717496015607869",
       "cites_id": [
         "13046717496015607869"
@@ -189,7 +189,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:pyW8ca7W8N0C",
-      "num_citations": 53,
+      "num_citations": 54,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=905056719586804959",
       "cites_id": [
         "905056719586804959"
@@ -205,11 +205,28 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:L8Ckcad2t8MC",
-      "num_citations": 50,
+      "num_citations": 52,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6165359200339987314,14481763932524939801",
       "cites_id": [
         "6165359200339987314",
         "14481763932524939801"
+      ]
+    },
+    "zuRaB-oAAAAJ:YFjsv_pBGBYC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Language-codec: bridging discrete codec representations and speech language models",
+        "pub_year": "2025",
+        "citation": "ACL 2025 Oral 🏆, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:YFjsv_pBGBYC",
+      "num_citations": 38,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15333061713300156908,587018265008712015",
+      "cites_id": [
+        "15333061713300156908",
+        "587018265008712015"
       ]
     },
     "zuRaB-oAAAAJ:dhFuZR0502QC": {
@@ -227,23 +244,6 @@
       "cites_id": [
         "17430334025101578800",
         "14616262088475535577"
-      ]
-    },
-    "zuRaB-oAAAAJ:YFjsv_pBGBYC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Language-codec: bridging discrete codec representations and speech language models",
-        "pub_year": "2025",
-        "citation": "ACL 2025 Oral 🏆, 2025"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:YFjsv_pBGBYC",
-      "num_citations": 37,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15333061713300156908,587018265008712015",
-      "cites_id": [
-        "15333061713300156908",
-        "587018265008712015"
       ]
     },
     "zuRaB-oAAAAJ:R3hNpaxXUhUC": {
@@ -272,7 +272,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:vV6vV6tmYwMC",
-      "num_citations": 34,
+      "num_citations": 36,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8109342310362883971,7126962714054642795",
       "cites_id": [
         "8109342310362883971",
@@ -328,6 +328,22 @@
         "4275720112972458249"
       ]
     },
+    "zuRaB-oAAAAJ:Se3iqnhoufwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "OmniSep: Unified Omni-Modality Sound Separation with Query-Mixup",
+        "pub_year": "2024",
+        "citation": "ICLR 2025, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:Se3iqnhoufwC",
+      "num_citations": 27,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15235105331923607201",
+      "cites_id": [
+        "15235105331923607201"
+      ]
+    },
     "zuRaB-oAAAAJ:_Qo2XoVZTnwC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -343,6 +359,22 @@
       "cites_id": [
         "5855652756488203104",
         "2264660196210151980"
+      ]
+    },
+    "zuRaB-oAAAAJ:kNdYIx-mwKoC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Llava-mr: Large language-and-vision assistant for video moment retrieval",
+        "pub_year": "2026",
+        "citation": "International Conference on Pattern Recognition, 678-693, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:kNdYIx-mwKoC",
+      "num_citations": 26,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9761189933575309456",
+      "cites_id": [
+        "9761189933575309456"
       ]
     },
     "zuRaB-oAAAAJ:roLk4NBRz8UC": {
@@ -361,22 +393,6 @@
         "16580481280231624909"
       ]
     },
-    "zuRaB-oAAAAJ:kNdYIx-mwKoC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Llava-mr: Large language-and-vision assistant for video moment retrieval",
-        "pub_year": "2026",
-        "citation": "International Conference on Pattern Recognition, 678-693, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:kNdYIx-mwKoC",
-      "num_citations": 24,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9761189933575309456",
-      "cites_id": [
-        "9761189933575309456"
-      ]
-    },
     "zuRaB-oAAAAJ:ZeXyd9-uunAC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -393,22 +409,6 @@
         "14858638060087355065"
       ]
     },
-    "zuRaB-oAAAAJ:Se3iqnhoufwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "OmniSep: Unified Omni-Modality Sound Separation with Query-Mixup",
-        "pub_year": "2024",
-        "citation": "ICLR 2025, 2024"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:Se3iqnhoufwC",
-      "num_citations": 24,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15235105331923607201",
-      "cites_id": [
-        "15235105331923607201"
-      ]
-    },
     "zuRaB-oAAAAJ:YOwf2qJgpHMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -419,7 +419,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:YOwf2qJgpHMC",
-      "num_citations": 16,
+      "num_citations": 17,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7494014608082809312,2113119611050885319",
       "cites_id": [
         "7494014608082809312",
@@ -456,6 +456,22 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18124095864041414391",
       "cites_id": [
         "18124095864041414391"
+      ]
+    },
+    "zuRaB-oAAAAJ:RHpTSmoSYBkC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "T2A-Feedback: Improving Basic Capabilities of Text-to-Audio Generation via Fine-grained AI Feedback",
+        "pub_year": "2025",
+        "citation": "ACL 2025 Oral 🏆, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:RHpTSmoSYBkC",
+      "num_citations": 14,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12315614978914049800",
+      "cites_id": [
+        "12315614978914049800"
       ]
     },
     "zuRaB-oAAAAJ:7PzlFSSx8tAC": {
@@ -496,7 +512,7 @@
       "bib": {
         "title": "Wavbench: Benchmarking reasoning, colloquialism, and paralinguistics for end-to-end spoken dialogue models",
         "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2602.12135, 2026"
+        "citation": "AAAI 2027, 2026"
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:35N4QoGY0k4C",
@@ -520,22 +536,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9517869040528200200",
       "cites_id": [
         "9517869040528200200"
-      ]
-    },
-    "zuRaB-oAAAAJ:RHpTSmoSYBkC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "T2A-Feedback: Improving Basic Capabilities of Text-to-Audio Generation via Fine-grained AI Feedback",
-        "pub_year": "2025",
-        "citation": "ACL 2025 Oral 🏆, 2025"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:RHpTSmoSYBkC",
-      "num_citations": 11,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12315614978914049800",
-      "cites_id": [
-        "12315614978914049800"
       ]
     },
     "zuRaB-oAAAAJ:9yKSN-GCB0IC": {
@@ -564,10 +564,27 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:f2IySw72cVMC",
-      "num_citations": 8,
+      "num_citations": 10,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4674945081687460943",
       "cites_id": [
         "4674945081687460943"
+      ]
+    },
+    "zuRaB-oAAAAJ:xtRiw3GOFMkC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Multimodal duplex interaction agent",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2609.08977, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:xtRiw3GOFMkC",
+      "num_citations": 9,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8393781103430291365,14625164004276735786",
+      "cites_id": [
+        "8393781103430291365",
+        "14625164004276735786"
       ]
     },
     "zuRaB-oAAAAJ:yD5IFk8b50cC": {
@@ -586,6 +603,22 @@
         "12561164896225653926"
       ]
     },
+    "zuRaB-oAAAAJ:bFI3QPDXJZMC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Audio editing in the era of foundation models: A survey",
+        "pub_year": "2026",
+        "citation": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026 …, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:bFI3QPDXJZMC",
+      "num_citations": 7,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2067190096661080247",
+      "cites_id": [
+        "2067190096661080247"
+      ]
+    },
     "zuRaB-oAAAAJ:4TOpqqG69KYC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -602,40 +635,6 @@
         "6178992905211935793"
       ]
     },
-    "zuRaB-oAAAAJ:bFI3QPDXJZMC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Audio editing in the era of foundation models: A survey",
-        "pub_year": "2026",
-        "citation": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026 …, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:bFI3QPDXJZMC",
-      "num_citations": 6,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2067190096661080247",
-      "cites_id": [
-        "2067190096661080247"
-      ]
-    },
-    "zuRaB-oAAAAJ:xtRiw3GOFMkC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Multimodal Duplex Interaction Agent",
-        "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2609.08977, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:xtRiw3GOFMkC",
-      "num_citations": 6,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16982165739989533518,14625164004276735786,8393781103430291365",
-      "cites_id": [
-        "16982165739989533518",
-        "14625164004276735786",
-        "8393781103430291365"
-      ]
-    },
     "zuRaB-oAAAAJ:a0OBvERweLwC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -650,6 +649,22 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12902027266175897061",
       "cites_id": [
         "12902027266175897061"
+      ]
+    },
+    "zuRaB-oAAAAJ:D03iK_w7-QYC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "VoxMind: An End-to-End Agentic Spoken Dialogue System",
+        "pub_year": "2026",
+        "citation": "ACL 2026 Main, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:D03iK_w7-QYC",
+      "num_citations": 5,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9405300777045820685",
+      "cites_id": [
+        "9405300777045820685"
       ]
     },
     "zuRaB-oAAAAJ:blknAaTinKkC": {
@@ -716,22 +731,6 @@
         "7148100529348824435"
       ]
     },
-    "zuRaB-oAAAAJ:D03iK_w7-QYC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "VoxMind: An End-to-End Agentic Spoken Dialogue System",
-        "pub_year": "2026",
-        "citation": "ACL 2026 Main, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:D03iK_w7-QYC",
-      "num_citations": 4,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9405300777045820685",
-      "cites_id": [
-        "9405300777045820685"
-      ]
-    },
     "zuRaB-oAAAAJ:bEWYMUwI8FkC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -748,6 +747,22 @@
         "10722664497888288039"
       ]
     },
+    "zuRaB-oAAAAJ:b0M2c_1WBrUC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "X -OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment",
+        "pub_year": "2026",
+        "citation": "EMNLP 2026 Main, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:b0M2c_1WBrUC",
+      "num_citations": 3,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9143098832215285499",
+      "cites_id": [
+        "9143098832215285499"
+      ]
+    },
     "zuRaB-oAAAAJ:TQgYirikUcIC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -762,22 +777,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=140718334018721935",
       "cites_id": [
         "140718334018721935"
-      ]
-    },
-    "zuRaB-oAAAAJ:b0M2c_1WBrUC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "X -OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment",
-        "pub_year": "2026",
-        "citation": "EMNLP 2026 Main, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:b0M2c_1WBrUC",
-      "num_citations": 2,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9143098832215285499",
-      "cites_id": [
-        "9143098832215285499"
       ]
     },
     "zuRaB-oAAAAJ:isC4tDSrTZIC": {
@@ -857,16 +856,16 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1926,
+  "citedby5y": 1971,
   "hindex": 23,
   "hindex5y": 23,
-  "i10index": 32,
-  "i10index5y": 32,
+  "i10index": 33,
+  "i10index5y": 33,
   "cites_per_year": {
     "2023": 5,
     "2024": 171,
-    "2025": 669,
-    "2026": 1074
+    "2025": 661,
+    "2026": 1127
   },
-  "updated": "2026-12-03T06:34:59+00:00"
+  "updated": "2026-12-16T19:00:49+00:00"
 }
