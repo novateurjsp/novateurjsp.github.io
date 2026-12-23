@@ -11,7 +11,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Senior Research Scientist in Tencent HunYuan LLM Team now. I am a core contributor to **Hy-Realtime-3.0**, with primary contributions to its reinforcement learning and agentic search capabilities, and was responsible for training the final model. 
+I am a Senior Research Scientist in Tencent HunYuan LLM Team now. I am a core contributor to **Hy Realtime**, with primary contributions to its reinforcement learning and agentic search capabilities, and was responsible for training the final model. 
 I also worked(intern) at [MSRA-Natural Language Computing Group](https://www.microsoft.com/en-us/research/group/natural-language-computing/) <img src='./images/microsoft_logo.svg' style="width: 4em;">, Alibaba Speech Lab, Qwen LLM Team ago. I have published some papers (第一作者) at the top international AI conferences such as ICLR2025, ACL2025, ACL2024, AAAI2025, ICASSP2024 with {% include scholar_citation.html %} on Google Scholar. I was selected as 华为天才少年, 阿里星 and **Chu Kochen Presidential Scholarship** in Zhejiang University in 2025.
 
 
