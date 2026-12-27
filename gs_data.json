@@ -18,7 +18,7 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://novateurjsp.github.io/",
-  "citedby": 1991,
+  "citedby": 2005,
   "publications": {
     "zuRaB-oAAAAJ:LkGwnXOMwfcC": {
       "container_type": "Publication",
@@ -48,7 +48,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:WF5omc3nYNoC",
-      "num_citations": 250,
+      "num_citations": 254,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7518588568983734053,2787238557889171864,7628731254388044901,8511304784214107973",
       "cites_id": [
         "7518588568983734053",
@@ -137,7 +137,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:-f6ydRqryjwC",
-      "num_citations": 71,
+      "num_citations": 70,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14050935485489651971,5575608582937276225,6508096615234957809",
       "cites_id": [
         "14050935485489651971",
@@ -173,7 +173,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:Wp0gIr-vW9MC",
-      "num_citations": 56,
+      "num_citations": 58,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6158515685735989233",
       "cites_id": [
         "6158515685735989233"
@@ -189,7 +189,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:pyW8ca7W8N0C",
-      "num_citations": 55,
+      "num_citations": 54,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=905056719586804959",
       "cites_id": [
         "905056719586804959"
@@ -205,7 +205,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:L8Ckcad2t8MC",
-      "num_citations": 52,
+      "num_citations": 51,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6165359200339987314,14481763932524939801",
       "cites_id": [
         "6165359200339987314",
@@ -229,6 +229,22 @@
         "587018265008712015"
       ]
     },
+    "zuRaB-oAAAAJ:R3hNpaxXUhUC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Spatialclip: Learning 3d-aware image representations from spatially discriminative language",
+        "pub_year": "2025",
+        "citation": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:R3hNpaxXUhUC",
+      "num_citations": 38,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15113088726414049003",
+      "cites_id": [
+        "15113088726414049003"
+      ]
+    },
     "zuRaB-oAAAAJ:dhFuZR0502QC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -246,22 +262,6 @@
         "14616262088475535577"
       ]
     },
-    "zuRaB-oAAAAJ:R3hNpaxXUhUC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Spatialclip: Learning 3d-aware image representations from spatially discriminative language",
-        "pub_year": "2025",
-        "citation": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2025"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:R3hNpaxXUhUC",
-      "num_citations": 37,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15113088726414049003",
-      "cites_id": [
-        "15113088726414049003"
-      ]
-    },
     "zuRaB-oAAAAJ:vV6vV6tmYwMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -273,10 +273,9 @@
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:vV6vV6tmYwMC",
       "num_citations": 36,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8109342310362883971,7126962714054642795",
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8109342310362883971",
       "cites_id": [
-        "8109342310362883971",
-        "7126962714054642795"
+        "8109342310362883971"
       ]
     },
     "zuRaB-oAAAAJ:mB3voiENLucC": {
@@ -328,6 +327,22 @@
         "13968931886912508853"
       ]
     },
+    "zuRaB-oAAAAJ:kNdYIx-mwKoC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Llava-mr: Large language-and-vision assistant for video moment retrieval",
+        "pub_year": "2026",
+        "citation": "International Conference on Pattern Recognition, 678-693, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:kNdYIx-mwKoC",
+      "num_citations": 27,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9761189933575309456",
+      "cites_id": [
+        "9761189933575309456"
+      ]
+    },
     "zuRaB-oAAAAJ:Se3iqnhoufwC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -359,22 +374,6 @@
       "cites_id": [
         "5855652756488203104",
         "2264660196210151980"
-      ]
-    },
-    "zuRaB-oAAAAJ:kNdYIx-mwKoC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Llava-mr: Large language-and-vision assistant for video moment retrieval",
-        "pub_year": "2026",
-        "citation": "International Conference on Pattern Recognition, 678-693, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:kNdYIx-mwKoC",
-      "num_citations": 26,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9761189933575309456",
-      "cites_id": [
-        "9761189933575309456"
       ]
     },
     "zuRaB-oAAAAJ:roLk4NBRz8UC": {
@@ -426,6 +425,24 @@
         "2113119611050885319"
       ]
     },
+    "zuRaB-oAAAAJ:xtRiw3GOFMkC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Multimodal Duplex Interaction Agent",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2609.08977, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:xtRiw3GOFMkC",
+      "num_citations": 16,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16982165739989533518,14625164004276735786,8393781103430291365",
+      "cites_id": [
+        "16982165739989533518",
+        "14625164004276735786",
+        "8393781103430291365"
+      ]
+    },
     "zuRaB-oAAAAJ:M3ejUd6NZC8C": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -440,6 +457,38 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13476468829880104679",
       "cites_id": [
         "13476468829880104679"
+      ]
+    },
+    "zuRaB-oAAAAJ:7PzlFSSx8tAC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "InSerter: Speech Instruction Following with Unsupervised Interleaved Pre-training",
+        "pub_year": "2025",
+        "citation": "ACL 2025 Main, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:7PzlFSSx8tAC",
+      "num_citations": 15,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1525001266722317528",
+      "cites_id": [
+        "1525001266722317528"
+      ]
+    },
+    "zuRaB-oAAAAJ:35N4QoGY0k4C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Wavbench: Benchmarking reasoning, colloquialism, and paralinguistics for end-to-end spoken dialogue models",
+        "pub_year": "2026",
+        "citation": "AAAI 2027, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:35N4QoGY0k4C",
+      "num_citations": 14,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2927311641229004240",
+      "cites_id": [
+        "2927311641229004240"
       ]
     },
     "zuRaB-oAAAAJ:HDshCWvjkbEC": {
@@ -474,38 +523,6 @@
         "12315614978914049800"
       ]
     },
-    "zuRaB-oAAAAJ:7PzlFSSx8tAC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "InSerter: Speech Instruction Following with Unsupervised Interleaved Pre-training",
-        "pub_year": "2025",
-        "citation": "ACL 2025 Main, 2025"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:7PzlFSSx8tAC",
-      "num_citations": 14,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1525001266722317528",
-      "cites_id": [
-        "1525001266722317528"
-      ]
-    },
-    "zuRaB-oAAAAJ:35N4QoGY0k4C": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Wavbench: Benchmarking reasoning, colloquialism, and paralinguistics for end-to-end spoken dialogue models",
-        "pub_year": "2026",
-        "citation": "AAAI 2027, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:35N4QoGY0k4C",
-      "num_citations": 13,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2927311641229004240",
-      "cites_id": [
-        "2927311641229004240"
-      ]
-    },
     "zuRaB-oAAAAJ:UebtZRa9Y70C": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -536,23 +553,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9517869040528200200",
       "cites_id": [
         "9517869040528200200"
-      ]
-    },
-    "zuRaB-oAAAAJ:xtRiw3GOFMkC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Multimodal duplex interaction agent",
-        "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2609.08977, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:xtRiw3GOFMkC",
-      "num_citations": 11,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8393781103430291365,14625164004276735786",
-      "cites_id": [
-        "8393781103430291365",
-        "14625164004276735786"
       ]
     },
     "zuRaB-oAAAAJ:9yKSN-GCB0IC": {
@@ -597,7 +597,7 @@
       },
       "filled": false,
       "author_pub_id": "zuRaB-oAAAAJ:yD5IFk8b50cC",
-      "num_citations": 8,
+      "num_citations": 9,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12561164896225653926",
       "cites_id": [
         "12561164896225653926"
@@ -635,6 +635,22 @@
         "6178992905211935793"
       ]
     },
+    "zuRaB-oAAAAJ:D03iK_w7-QYC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "VoxMind: An End-to-End Agentic Spoken Dialogue System",
+        "pub_year": "2026",
+        "citation": "ACL 2026 Main, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "zuRaB-oAAAAJ:D03iK_w7-QYC",
+      "num_citations": 6,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9405300777045820685",
+      "cites_id": [
+        "9405300777045820685"
+      ]
+    },
     "zuRaB-oAAAAJ:a0OBvERweLwC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -649,22 +665,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12902027266175897061",
       "cites_id": [
         "12902027266175897061"
-      ]
-    },
-    "zuRaB-oAAAAJ:D03iK_w7-QYC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "VoxMind: An End-to-End Agentic Spoken Dialogue System",
-        "pub_year": "2026",
-        "citation": "ACL 2026 Main, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "zuRaB-oAAAAJ:D03iK_w7-QYC",
-      "num_citations": 5,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9405300777045820685",
-      "cites_id": [
-        "9405300777045820685"
       ]
     },
     "zuRaB-oAAAAJ:blknAaTinKkC": {
@@ -880,7 +880,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1990,
+  "citedby5y": 2004,
   "hindex": 23,
   "hindex5y": 23,
   "i10index": 34,
@@ -888,8 +888,8 @@
   "cites_per_year": {
     "2023": 5,
     "2024": 171,
-    "2025": 661,
-    "2026": 1146
+    "2025": 659,
+    "2026": 1159
   },
-  "updated": "2026-12-23T02:03:43+00:00"
+  "updated": "2026-12-27T15:28:53+00:00"
 }
